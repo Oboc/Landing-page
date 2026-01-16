@@ -1,0 +1,240 @@
+
+/*The navbar section*/
+.navbar{
+    display: flex;
+    background-color: white;
+    color: #1a1a2e;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: 0.9rem;
+}
+.navbar .nav-1 ul{
+  display: flex;
+  list-style-type: none;  
+}
+.navbar .nav-1 i{
+ color: #7b5cff;
+}
+.navbar .nav-1 ul li a{
+    text-decoration: none;
+}
+
+.navbar .nav-2 ul{
+    display: flex;
+    gap: 3rem;
+    list-style-type: none;
+}
+.navbar .nav-2 ul li a{
+    text-decoration: none;
+}
+
+/*The first section*/
+section{
+    background-color: #c0d6fc;
+}
+section .body{
+    padding: 4rem;
+}
+section .body .body-1 .btn{
+    display: flex;
+    gap: 1rem;
+}
+section .body .body-1 .btn .btn-1 button{
+   background-color: #7b5cff;
+   color: white;
+   width: 150px;
+   height: 50px;
+   border: none;
+}
+section .body .body-1 .btn .btn-2 button{
+   background-color: white;
+   color: #4b4b4b;
+   width: 150px;
+   height: 50px;
+   border: none;
+}
+
+
+
+/*The second section*/
+.sect .fast{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 2rem;
+    padding: 3rem;
+}
+.sect .fast .fast-1{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    border: 2px solid #e6e6e6;
+    padding: 2rem;
+}
+.sect .fast .fast-1 .fast-1-1 i{
+    width: 20px;
+    color: #7b5cff;
+}
+
+.sect .fast .fast-2{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    border: 2px solid #e6e6e6;
+    padding: 2rem;
+}
+.sect .fast .fast-2 .fast-2-1 i{
+    width: 20px;
+    color: #7b5cff;
+}
+.sect .fast .fast-3{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    border: 2px solid #e6e6e6;
+    padding: 2rem;
+}
+.sect .fast .fast-3 .fast-3-1 i{
+    width: 20px;
+    color: #7b5cff;
+}
+/*Trusted section*/
+footer .trusted{
+    background-color: #f1f4f9;
+    border-top: 1px solid #e6e6e6;
+   
+}
+footer .trusted .trusted-1 .trusted-1-1{
+justify-content: center;
+align-items: center;
+display: flex;
+}
+footer .trusted .trusted-1 .trusted-2-2{
+display: flex;
+justify-content: center;
+gap: 3rem;
+}
+footer .trusted .trusted-1 .trusted-2-3{
+display: flex;
+align-items: center;
+gap: 0.5rem;
+}
+
+
+@media only screen and (max-width: 600px) {
+/*The navbar section*/
+.navbar{
+    display: flex;
+    background-color: white;
+    color: #1a1a2e;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: 0.9rem;
+}
+.navbar .nav-1 ul{
+  display: flex;
+  list-style-type: none;  
+}
+.navbar .nav-1 i{
+ color: #7b5cff;
+}
+.navbar .nav-1 ul li a{
+    text-decoration: none;
+}
+.navbar .nav-2{
+    display: none;
+}
+.navbar .nav-2 ul{
+    display: flex;
+    gap: 3rem;
+    list-style-type: none;
+}
+.navbar .nav-2 ul li a{
+    text-decoration: none;
+}
+/*The first section*/
+
+section .body .body-1 .btn{
+    display: block;
+}
+section .body .body-1 .btn .btn-1 button{
+   background-color: #7b5cff;
+   color: white;
+   width: 150px;
+   height: 50px;
+   border: none;
+   margin: 1rem;
+}
+section .body .body-1 .btn .btn-2 button{
+   background-color: white;
+   color: #4b4b4b;
+   width: 150px;
+   height: 50px;
+   border: none;
+   margin: 1rem;
+}
+/*The second section*/
+.sect .fast{
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+.sect .fast .fast-1{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    border: 2px solid #e6e6e6;
+}
+.sect .fast .fast-1 .fast-1-1 i{
+    width: 20px;
+    color: #7b5cff;
+}
+
+.sect .fast .fast-2{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    border: 2px solid #e6e6e6;
+}
+.sect .fast .fast-2 .fast-2-1 i{
+    width: 20px;
+    color: #7b5cff;
+}
+.sect .fast .fast-3{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    border: 2px solid #e6e6e6;
+}
+.sect .fast .fast-3 .fast-3-1 i{
+    width: 20px;
+    color: #7b5cff;
+}
+/*Trusted section*/
+footer .trusted{
+    background-color: #f1f4f9;
+    border-top: 1px solid #e6e6e6;
+   
+}
+footer .trusted .trusted-1 .trusted-1-1{
+justify-content: center;
+align-items: center;
+display: flex;
+}
+footer .trusted .trusted-1 .trusted-2-2{
+display: block;
+justify-content: center;
+
+
+gap: 1rem;
+}
+footer .trusted .trusted-1 .trusted-2-3{
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 0.5rem;
+}
+
+}
